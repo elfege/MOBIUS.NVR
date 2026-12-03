@@ -127,10 +127,10 @@ offered commercially; the source and its history are maintained privately.
 <!-- STATS:START -->
 | | |
 |---|---|
-| **Current release** | `v7.9.0` — actively developed (1502 commits) |
+| **Current release** | `v7.9.1` — actively developed (1504 commits) |
 | **Cameras unified** | 6 vendor families — Eufy · Reolink · UniFi · Amcrest · SV3C · generic ONVIF |
 | **Codebase** | ~138k lines (Python backend + React-Native app) |
-| **Quality gate** | 1177 automated tests across 138 suites, run on every release |
+| **Quality gate** | 1178 automated tests across 138 suites, run on every release |
 
 <sub>Figures regenerated from the private repository on each release.</sub>
 <!-- STATS:END -->
